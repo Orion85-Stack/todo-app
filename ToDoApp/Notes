@@ -1,0 +1,75 @@
+Note 1:
+In the console:
+
+to see which methods are applicable to a function - you can use : e.g dir(str.capitalize)
+    This will then show you all the methods applicable on a str data type.
+
+To see a more full description of a specific method - you can then use : e.g help(list.append)
+    This will show you then the breakdown of the method and if there are any arguments applicable as well.
+
+Note:
+You can use both of these in the main code as well, you just need to enclose them then in a print() function
+
+
+Note 2:
+
+| - this is called a Bitwise operator
+
+eg. case 'show' | 'display'     - here the | is standing for "Bitwise or" operator. So it will match either strings to
+the case
+
+Note 3:
+
+To show numbers in front of something - use the enumerate function
+eg. for index, item in enumerate (todo):     -- remember to add the first index as well as there will be 2 elements now
+        print(index, item)
+
+Note 4:
+F-Strings : f""
+Use it for custom formatting : f"{index} to {item}"
+
+Note 5:
+file funtions -
+.open
+.readlines      #reads the file and returns a list of lines. Return type list of strings. Used when you want to process the file line by line. Best for line by line processing
+.read           #reads entire file as a single string. Return type str. Used when you want the whole file as one block. Best for full text processing.
+.writelines     #writes a list (iterable) of strings to a file. Input iterable. Used when you already have multiple lines stored separately. Used when you already have a collection of lines
+.write          #writes a single string to a file. Input str. Used when you want to write one block of text. Manually include newline character (\n). Used when generating/ formatting text dynamically
+
+zip funtions    #Used to combine multiple iterables(like lists, tuples, etc) into pairs (or tuples) by matching elements positions by position. It "zips" things together
+                # Note that it will stop when the shortest iterable finishes
+                # Used for :1) Looping over multiple lists together 2) Creating dictionaries
+
+Note 6:
+List comprehensions = always start with []
+
+Note 7:
+Steps of Creating & Maintaining a program
+
+1) Start with a MVP (Minimum Viable Product)
+    - Does not have all the features, but have minimum features that users can use and provide feedback
+    - Add features based on user feedback
+
+2) Then add features
+3) Fixing bugs
+4) Once in a while, want to go back to code to optimize
+
+Note 7:
+Docstrings
+
+Docstrings - help explain the functions + arg and how to use them
+
+Use """ """ (triple quotes to document in the docstring)
+
+Note 8:
+Whenever you want to create a process - put it in a funtion
+
+Note 9:
+When importing functions :
+Can use either :
+    - from functions import ...
+        - Here you can import the functions that you need or you will need to list all the functions
+          individually
+    or
+    - import functions
+        - Here you will then need to add the syntax : functions.get_todos() in the code
