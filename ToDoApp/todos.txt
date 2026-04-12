@@ -2,10 +2,9 @@ fight
 update the OS
 fix the pipes
 fix the shower
-fix the start
-Buy a camera
-make the bed
-make soup
-make pizza
+Sell the painting
+Buy plants
 Clean the code
 Master Python
+My newest todo
+And last add
